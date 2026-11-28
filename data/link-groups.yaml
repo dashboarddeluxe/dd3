@@ -183,7 +183,7 @@ nba_spurs:
   base: https://www.nba.com/stats/players/traditional
   groups:
     leaders:
-      template: CF=MIN*GE*15&SeasonType=Regular%20Season&TeamID=1610612759&dir=-1&sort={sort}
+      template: CF=MIN*GE*10&SeasonType=Regular%20Season&TeamID=1610612759&dir=-1&sort={sort}
       keys: [sort]
       items:
         - id: fantasy
@@ -197,7 +197,7 @@ nba_spurs_defense:
   base: https://www.nba.com/stats/players/defense
   groups:
     leaders:
-      template: CF=MIN*GE*15&Outcome=W&SeasonType=Regular%20Season&TeamID=1610612759&dir=-1&sort={sort}
+      template: CF=MIN*GE*10&Outcome=W&SeasonType=Regular%20Season&TeamID=1610612759&dir=-1&sort={sort}
       keys: [sort]
       items:
         - id: def_rating
