@@ -16,6 +16,7 @@ blocks:
       - "Spurs | https://www.espn.com/nba/team/_/name/sa/san-antonio-spurs"
   - label: NBA Stats
     from: nba_advanced:leaders
+  - from: nba_traditional:leaders
   - row:
       - "Basketball Reference | https://www.basketball-reference.com/"
       - "Spurs | https://www.basketball-reference.com/teams/SAS/"

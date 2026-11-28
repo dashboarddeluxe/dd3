@@ -165,6 +165,17 @@ nba_advanced:
           title: Net Rating
           values: [NET_RATING]
 
+nba_traditional:
+  base: https://www.nba.com/stats/players/traditional
+  groups:
+    leaders:
+      template: CF=GP_RANK*LE*250:MIN_RANK*LE*250&SeasonType=Regular%20Season&TeamID=0&dir=A&sort={sort}
+      keys: [sort]
+      items:
+        - id: plus_minus
+          title: Plus Minus
+          values: [PLUS_MINUS]
+
 nba_spurs:
   base: https://www.nba.com/stats/players/traditional
   groups:
