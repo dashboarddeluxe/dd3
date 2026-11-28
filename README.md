@@ -201,6 +201,6 @@ Static output goes to `public/`.
 
 **Netlify** — `netlify.toml` runs `npm ci && npm run build` with `NODE_VERSION=22` and `HUGO_VERSION=0.163.3`.
 
-**Cloudflare Pages** — see `wrangler.toml`; build command `npm ci && npm run build`, output directory `public`.
+**Cloudflare Pages** — `wrangler.toml` sets `HUGO_VERSION=0.163.3` and `pages_build_output_dir = public`. Use framework preset **None**, build command **`npm run build`** (not the Hugo preset’s bare `hugo`, which ignores the npm `hugo-extended` package and Tailwind on `PATH`).
 
 Edit links in `content/*.md` and `data/link-groups.yaml`; no rebuild of components required beyond `npm run build`.

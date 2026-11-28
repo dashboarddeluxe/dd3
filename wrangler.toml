@@ -1,8 +1,15 @@
-# Cloudflare Pages — set in dashboard or use wrangler pages deploy
-# Build command: npm ci && npm run build
-# Build output: public
-# Environment: HUGO_VERSION=0.163.3, NODE_VERSION=22
+# Cloudflare Pages (wrangler.toml = source of truth when pages_build_output_dir is set)
+#
+# Builds → Framework preset: None (not "Hugo" — that runs stock `hugo` ~0.147)
+# Builds → Build command: npm run build
+# Builds → Output directory: public (also set via pages_build_output_dir below)
+#
+# Pages runs `npm clean-install` before your build command; do not repeat `npm ci` unless you want to.
 
 name = "dashboard-deluxe-3"
 compatibility_date = "2025-01-01"
 pages_build_output_dir = "public"
+
+[vars]
+HUGO_VERSION = "0.163.3"
+NODE_VERSION = "22"
