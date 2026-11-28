@@ -14,8 +14,9 @@ blocks:
       - "Scores | https://espn.com/nba/scoreboard"
       - "Standings | https://espn.com/nba/standings"
       - "Spurs | https://www.espn.com/nba/team/_/name/sa/san-antonio-spurs"
-  - label: NBA Stats
+  - label: NBA Advanced Stats
     from: nba_advanced:leaders
+  - label: NBA Traditional Stats
   - from: nba_traditional:leaders
   - row:
       - "Basketball Reference | https://www.basketball-reference.com/"

@@ -175,6 +175,9 @@ nba_traditional:
         - id: plus_minus
           title: Plus Minus
           values: [PLUS_MINUS]
+        - id: nba_fantasy_pts
+          title: Total Fantasy Points
+          values: [NBA_FANTASY_PTS]
 
 nba_spurs:
   base: https://www.nba.com/stats/players/traditional
