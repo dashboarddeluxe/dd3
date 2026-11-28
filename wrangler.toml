@@ -5,6 +5,9 @@
 # Builds → Output directory: public (also set via pages_build_output_dir below)
 #
 # Pages runs `npm clean-install` before your build command; do not repeat `npm ci` unless you want to.
+#
+# Deploy must use the latest commit (do not use "Retry deployment" on an old failed build).
+# After [vars], build log should list HUGO_VERSION and NODE_VERSION — not "(none found)".
 
 name = "dashboard-deluxe-3"
 compatibility_date = "2025-01-01"
