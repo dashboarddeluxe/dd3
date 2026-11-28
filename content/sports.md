@@ -17,7 +17,7 @@ blocks:
   - label: NBA Advanced Stats
     from: nba_advanced:leaders
   - label: NBA Traditional Stats
-  - from: nba_traditional:leaders
+    from: nba_traditional:leaders
   - row:
       - "Basketball Reference | https://www.basketball-reference.com/"
       - "Spurs | https://www.basketball-reference.com/teams/SAS/"
