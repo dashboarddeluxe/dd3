@@ -11,7 +11,8 @@ blocks:
   - title: "Diagnostics"
     row:
       - "Google PageSpeed Insights | https://developers.google.com/speed/pagespeed/insights/"
-      - "DD | https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fdashd.netlify.app%2F"
+      - "DD | https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fdashboarddeluxe.pages.dev%2F"
+      - "DD2 | https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fdashd2.pages.dev%2F"
   - row:
       - "Whois Lookup | https://whois.domaintools.com/"
       - "IP Location Finder | https://iplocation.io/"
