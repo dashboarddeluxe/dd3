@@ -1,0 +1,13 @@
+# Dashboard Deluxe 3
+
+> Personal link launcher: one scrollable page of categorized shortcuts with fuzzy keyboard search (`/`), recent links, and dark/light theme. Built with Hugo and Tailwind CSS v4.
+
+Press `/` to filter links; arrow keys and Enter open matches. Link data lives in the repository under `content/` and `data/link-groups.yaml`.
+
+## Site
+
+- [Home](/): Single-page dashboard of all categories and shortcuts
+
+## Source
+
+- [README](https://github.com/dashboarddeluxe/dd3/blob/main/README.md): Features, link format, parameterized groups, development, and deploy

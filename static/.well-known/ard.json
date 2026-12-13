@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:dd-3.netlify.app:dashboard",
+      "displayName": "Dashboard Deluxe 3",
+      "type": "text/html",
+      "url": "https://dd-3.netlify.app/",
+      "representativeQueries": [
+        "What links are on this dashboard?",
+        "How do I search shortcuts with the keyboard?",
+        "What categories of sites does this launcher include?"
+      ]
+    }
+  ]
+}
