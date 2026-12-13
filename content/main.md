@@ -53,7 +53,7 @@ blocks:
       - "Telegram | https://web.telegram.org/"
   - row:
       - "World Time Buddy | https://www.worldtimebuddy.com/"
-      - "Preset | https://www.worldtimebuddy.com/?pl=1&lid=1701668,5192726,3369157,6167865,2193733,1566083,5308655&h=1701668&hf=0"
+      - "Preset | https://www.worldtimebuddy.com/?pl=1&lid=1701668,6167865,2193733,1566083,5308655&h=1701668&hf=0"
   - row:
       - "Speed Test | https://www.speedtest.net/"
       - "Cloudflare | https://speed.cloudflare.com/"
