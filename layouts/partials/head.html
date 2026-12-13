@@ -1,6 +1,10 @@
 <head>
-  {{ $themeInit := resources.Get "js/theme-init.js" | minify }}
-  <script>{{ $themeInit.Content | safeJS }}</script>
+  {{ with resources.Get "js/theme-init.js" | minify | fingerprint }}
+    <script
+      src="{{ .RelPermalink }}"
+      {{ if not hugo.IsDevelopment }}integrity="{{ .Data.Integrity }}" crossorigin="anonymous"{{ end }}
+    ></script>
+  {{ end }}
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#5c8fd6" />

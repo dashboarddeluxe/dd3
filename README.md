@@ -157,8 +157,6 @@ Requires Python 3 (`scripts/run-python.js` finds `python` / `python3` / `py` on 
 
 Filtering is hierarchical: a section title match shows the whole section; a group heading match shows that group; otherwise only matching rows stay visible. Unmatched sections are hidden. A status message announces match counts and zero results (`aria-live="polite"`).
 
-Append `?debugSearch=1` to the URL to run client-side search assertions in the browser console.
-
 ## Theme
 
 - Default: `prefers-color-scheme` on first visit.

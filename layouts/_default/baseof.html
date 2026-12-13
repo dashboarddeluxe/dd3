@@ -27,7 +27,11 @@
         <path stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7" />
       </svg>
     </button>
-    {{ $js := slice (resources.Get "js/theme.js") (resources.Get "js/nav.js") (resources.Get "js/search.js") (resources.Get "js/recent.js") (resources.Get "js/scroll.js") | resources.Concat "js/site.js" | minify }}
-    <script>{{ $js.Content | safeJS }}</script>
+    {{ with slice (resources.Get "js/theme.js") (resources.Get "js/nav.js") (resources.Get "js/search.js") (resources.Get "js/recent.js") (resources.Get "js/scroll.js") | resources.Concat "js/site.js" | minify | fingerprint }}
+      <script
+        src="{{ .RelPermalink }}"
+        {{ if not hugo.IsDevelopment }}integrity="{{ .Data.Integrity }}" crossorigin="anonymous"{{ end }}
+      ></script>
+    {{ end }}
   </body>
 </html>

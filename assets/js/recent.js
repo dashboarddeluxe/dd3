@@ -9,11 +9,34 @@ function recentRowEl() {
   return recentBlock()?.querySelector("[data-recent-row]");
 }
 
+function isAllowedRecentHref(href) {
+  if (typeof href !== "string") return false;
+  try {
+    const protocol = new URL(href).protocol;
+    return protocol === "https:" || protocol === "http:";
+  } catch {
+    return false;
+  }
+}
+
+function sanitizeRecentItems(items) {
+  return items.filter(
+    (item) =>
+      item &&
+      typeof item.title === "string" &&
+      item.title &&
+      isAllowedRecentHref(item.href),
+  );
+}
+
 function readRecent() {
   try {
     const raw = localStorage.getItem(RECENT_KEY);
     const items = raw ? JSON.parse(raw) : [];
-    return Array.isArray(items) ? items : [];
+    if (!Array.isArray(items)) return [];
+    const clean = sanitizeRecentItems(items);
+    if (clean.length !== items.length) writeRecent(clean);
+    return clean;
   } catch {
     return [];
   }
@@ -24,7 +47,7 @@ function writeRecent(items) {
 }
 
 function recordRecent(title, href) {
-  if (!title || !href?.startsWith("http")) return;
+  if (!title || !isAllowedRecentHref(href)) return;
   const items = readRecent().filter((item) => item.href !== href);
   items.unshift({ title, href, at: Date.now() });
   writeRecent(items);
