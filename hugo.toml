@@ -2,7 +2,6 @@ baseURL = "https://dd-3.netlify.app/"
 enableRobotsTXT = true
 locale = "en-us"
 title = "Dashboard Deluxe 3"
-enableRobotsTXT = true
 disableHugoGeneratorInject = true
 disableKinds = ["taxonomy", "term"]
 
