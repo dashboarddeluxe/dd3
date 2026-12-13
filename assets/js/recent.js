@@ -9,6 +9,21 @@ function recentRowEl() {
   return recentBlock()?.querySelector("[data-recent-row]");
 }
 
+function recentStatusEl() {
+  return document.querySelector("[data-recent-status]");
+}
+
+function announceRecent(count) {
+  const status = recentStatusEl();
+  if (!status) return;
+  if (!count) {
+    status.textContent = "";
+    return;
+  }
+  const noun = count === 1 ? "link" : "links";
+  status.textContent = `Recent updated. ${count} ${noun} shown.`;
+}
+
 function isAllowedRecentHref(href) {
   if (typeof href !== "string") return false;
   try {
@@ -64,6 +79,7 @@ function renderRecent() {
   if (!items.length) {
     section.classList.add("hidden");
     delete section.dataset.hasLinks;
+    announceRecent(0);
     return;
   }
 
@@ -85,6 +101,7 @@ function renderRecent() {
 
   section.dataset.hasLinks = "true";
   section.classList.remove("hidden");
+  announceRecent(items.length);
 }
 
 document.addEventListener(

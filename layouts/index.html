@@ -2,6 +2,7 @@
 {{ $showAll := .Site.Params.disableHiding }}
 <section id="recent-links" class="section-card hidden" data-recent-section aria-label="Recent links">
   <h2 class="section-title">Recent</h2>
+  <p class="sr-only" aria-live="polite" aria-atomic="true" data-recent-status></p>
   <div class="section-body">
     <div class="link-row" data-link-row data-recent-row></div>
   </div>

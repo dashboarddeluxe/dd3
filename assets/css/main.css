@@ -158,7 +158,7 @@
       focus:border-accent focus:ring-2 focus:ring-accent/25 focus:outline-none;
 
     &::placeholder {
-      color: color-mix(in oklch, var(--color-text) 55%, transparent);
+      color: var(--color-muted);
     }
   }
 

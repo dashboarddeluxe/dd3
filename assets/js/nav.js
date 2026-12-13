@@ -1,7 +1,24 @@
-document.getElementById("menu-btn")?.addEventListener("click", () => {
-  const menu = document.getElementById("mobile-nav");
-  const open = menu?.classList.toggle("hidden") === false;
-  document.getElementById("menu-btn")?.setAttribute("aria-expanded", String(open));
+const menuBtn = document.getElementById("menu-btn");
+const mobileNav = document.getElementById("mobile-nav");
+
+function isMobileNavOpen() {
+  return mobileNav != null && !mobileNav.classList.contains("hidden");
+}
+
+function setMobileNavOpen(open) {
+  if (!mobileNav || !menuBtn) return;
+  mobileNav.classList.toggle("hidden", !open);
+  menuBtn.setAttribute("aria-expanded", String(open));
+}
+
+menuBtn?.addEventListener("click", () => {
+  setMobileNavOpen(!isMobileNavOpen());
+});
+
+document.addEventListener("keydown", (e) => {
+  if (e.key !== "Escape" || !isMobileNavOpen()) return;
+  setMobileNavOpen(false);
+  menuBtn.focus();
 });
 
 const navLinks = [...document.querySelectorAll(".js-scroll")];
@@ -17,7 +34,7 @@ navLinks.forEach((link) => {
         ? "auto"
         : "smooth",
     });
-    document.getElementById("mobile-nav")?.classList.add("hidden");
+    setMobileNavOpen(false);
   });
 });
 
