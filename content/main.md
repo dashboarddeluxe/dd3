@@ -8,18 +8,15 @@ build:
   render: never
   list: always
 blocks:
-  - title: "Readers"
-    row:
+  - row:
       - "Netvibes Dashboard | https://www.netvibes.com/dashboard"
       - "Mobile Netvibes | https://mobile.netvibes.com"
       - "Feedly | https://feedly.com"
       - "Inoreader | https://www.inoreader.com/"
-  - title: "Email"
-    row:
+  - row:
       - "Gmail | https://gmail.com"
       - "Yahoo! Mail | https://mail.yahoo.com"
-  - title: "Google"
-    row:
+  - row:
       - "Google | https://google.com"
       - "Image Search | https://images.google.com/"
       - "Maps | https://maps.google.com"
@@ -36,8 +33,7 @@ blocks:
       - "Wikipedia | https://en.wikipedia.org/wiki/Main_Page"
       - "Yahoo! | https://yahoo.com"
       - "Bing | https://bing.com"
-  - title: "Social"
-    row:
+  - row:
       - "Facebook | https://facebook.com/"
       - "Messenger | https://facebook.com/messages"
       - "Basic | https://mbasic.facebook.com"
@@ -47,19 +43,16 @@ blocks:
       - "Trends | https://x.com/i/trends"
       - "Reddit | https://www.reddit.com/"
       - "r/Philippines | https://www.reddit.com/r/Philippines/"
-  - title: "YouTube"
-    row:
+  - row:
       - "YouTube | https://youtube.com/"
       - "Subscriptions | https://youtube.com/feed/subscriptions"
       - "History | https://www.youtube.com/feed/history"
       - "Studio | https://studio.youtube.com/"
-  - title: "Messaging"
-    row:
+  - row:
       - "WhatsApp | https://web.whatsapp.com/"
       - "Telegram | https://web.telegram.org/"
       - "Discord | https://discord.com/channels/@me"
-  - title: "Time and Network"
-    row:
+  - row:
       - "World Time Buddy | https://www.worldtimebuddy.com/"
       - "Preset | https://www.worldtimebuddy.com/?pl=1&lid=1701668,6167865,2193733,1566083,5308655&h=1701668&hf=0"
   - row:
@@ -74,6 +67,7 @@ blocks:
     row:
       - "Shopee | https://shopee.ph/"
       - "My Purchases | https://shopee.ph/user/purchase"
+  - row:
       - "Lazada | https://lazada.com.ph/"
   - row:
       - "Maya | https://www.maya.ph/"
@@ -93,15 +87,20 @@ blocks:
       - "App Sales | https://www.app-sales.net/"
       - "Now Free | https://www.app-sales.net/nowfree/"
       - "Active Sales | https://www.app-sales.net/activesales/"
-      - "Portapps | https://portapps.io/apps/"
   - row:
       - "Glary Utilities | https://download.glarysoft.com/guportable.zip"
+  - row:
       - "TronScript | https://www.reddit.com/r/TronScript/wiki/downloads"
+  - row:
+      - "Portapps | https://portapps.io/apps/"
+  - row:
       - "TCP Optimizer | https://www.speedguide.net/downloads.php"
+  - row:
       - "CDKOffers | https://www.cdkoffers.com/"
   - row:
       - "CTT Windows Utility | https://github.com/ChrisTitusTech/winutil"
       - "irm christitus.com/win | iex | header"
+  - row:
       - "SmartTubeNext | https://github.com/yuliskov/SmartTubeNext"
   - row:
       - "The House of Portable | https://thehouseofportable.com/?home=1 | hidden"
@@ -110,19 +109,20 @@ blocks:
       - "Google News | https://news.google.com/?hl=en-PH&gl=PH&ceid=PH:en"
       - "AllSides | https://www.allsides.com/unbiased-balanced-news"
       - "Hacker News | https://news.ycombinator.com/"
+  - row:
       - "Rappler | https://www.rappler.com/"
       - "Inquirer | https://www.inquirer.net/"
       - "Archive.today | https://archive.ph/"
   - row:
       - "Spotify | https://open.spotify.com/"
-      - "Casa Daza | https://www.youtube.com/results?search_query=casa+daza+metro.style&sp=CAISAhAB"
-  - title: "Cable"
-    row:
+  - row:
       - "Sky Cable | https://www.mysky.com.ph/metromanila"
       - "Promos | https://www.mysky.com.ph/metromanila/promos"
       - "Service Advisories | https://www.mysky.com.ph/help-service-advisories"
       - "Advisory | https://skyadvisory.mysky.com.ph/"
       - "Support | https://www.mysky.com.ph/metromanila/contact-us/inquiries"
+  - row:
+      - "Casa Daza | https://www.youtube.com/results?search_query=casa+daza+metro.style&sp=CAISAhAB"
   - title: "Productivity"
     row:
       - "NapChart | https://napchart.com/app"
