@@ -11,6 +11,7 @@ blocks:
   - title: "BoardGameGeek"
     row:
       - "BoardGameGeek | https://boardgamegeek.com"
+      - "Hotness | https://boardgamegeek.com/hotness"
       - "Subscriptions | https://boardgamegeek.com/subscriptions"
       - "Search | https://boardgamegeek.com/advsearch/boardgame"
       - "GeekMarket | https://boardgamegeek.com/geekmarket/browse"
@@ -30,12 +31,12 @@ blocks:
   - title: "Reviews"
     row:
       - "Dice Tower | https://dicetower.com"
+      - "Watch It Played | https://www.youtube.com/@WatchItPlayed"
       - "Countdowns | https://www.youtube.com/@thedicetower/search?query=top"
       - "Week in Review | https://www.youtube.com/playlist?list=PLOlRvTbmD6tLXrBugjAV1nlFMW5Z4OzJy"
       - "Latest Reviews | https://dicetower.com/dice-tower-reviews"
   - row:
       - "iSlaytheDragon Reviews | https://islaythedragon.com/category/game-reviews/"
-  - row:
       - "Geeks Under Grace | https://www.geeksundergrace.com/tabletop/"
   - row:
       - "Meeple Like Us | https://meeplelikeus.co.uk/"
@@ -60,17 +61,13 @@ blocks:
   - row:
       - "steamworkshopdownloader.io | https://steamworkshopdownloader.io/ | hidden"
       - "Steam Workshop Download | https://steamworkshop.download | hidden"
-  - title: "Manila Stores"
+  - title: "Stores"
     row:
       - "GamingLib | https://www.gaminglib.com/collections/all?sort_by=created-descending"
-  - row:
       - "Geekbox PH | https://geekboxph.com/collections/shop-all?sort_by=created-descending"
       - "Shopee Store | https://shopee.ph/geekboxph?page=0&sortBy=ctime"
   - row:
       - "Board Game Essentials | https://shopee.ph/boardgameessentials?page=0&sortBy=ctime | hidden"
-  - title: "Board Game Stores"
-    row:
       - "Simple Game | https://shopee.ph/kinkong.ph?page=0&sortBy=ctime&tab=0 | hidden"
-  - row:
       - "Houmi Game | https://shopee.ph/houmi.ph?page=0&sortBy=ctime&tab=0 | hidden"
 ---

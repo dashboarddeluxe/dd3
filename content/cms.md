@@ -8,13 +8,14 @@ build:
   render: never
   list: always
 blocks:
-  - row:
+  - title: "Market"
+    row:
       - "GlobalStats Statcounter | https://gs.statcounter.com/"
       - "w3techs CMS Usage | https://w3techs.com/technologies/history_overview/content_management/all"
-  - row:
+  - title: "Other CMS"
+    row:
       - "Backdrop CMS | https://backdropcms.org"
       - "Roadmap | https://backdropcms.org/roadmap"
-  - row:
       - "Grav | https://getgrav.org/"
       - "Releases | https://github.com/getgrav/grav/releases"
   - title: "WordPress"

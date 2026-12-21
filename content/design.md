@@ -48,6 +48,8 @@ blocks:
       - "Logo Ipsum | https://logoipsum.com/"
   - row:
       - "Nucleo App Free Icons | https://nucleoapp.com/free-icons"
+      - "Lucide | https://lucide.dev/icons"
+      - "Phosphor | https://phosphoricons.com/"
   - title: "Patterns"
     row:
       - "Trianglify.io | https://trianglify.io/"
@@ -96,10 +98,12 @@ blocks:
       - "You Work for Them - Fonts | https://www.youworkforthem.com/fonts"
   - row:
       - "Weekly Fonts | https://www.weeklyfonts.com/"
-  - title: "Color Extraction"
+  - title: "Colors"
     row:
-      - "TinEye Color Extraction | https://labs.tineye.com/color/"
+      - "Coolors | https://coolors.co/"
+      - "Realtime Colors | https://www.realtimecolors.com/"
   - row:
+      - "TinEye Color Extraction | https://labs.tineye.com/color/"
       - "PHP Color Extract | https://www.coolphptools.com/color_extract"
   - title: "Inspiration"
     row:

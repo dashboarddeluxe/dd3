@@ -8,11 +8,15 @@ build:
   render: never
   list: always
 blocks:
-  - row:
+  - title: "Reading"
+    row:
       - "Goodreads | https://www.goodreads.com/"
       - "Recommendations | https://www.goodreads.com/recommendations"
       - "My Books | https://www.goodreads.com/review/list"
-  - row:
+      - "StoryGraph | https://app.thestorygraph.com/"
+      - "Open Library | https://openlibrary.org/"
+  - title: "E-Readers"
+    row:
       - "Calibre Portable | https://calibre-ebook.com/download_portable"
       - "What's New | https://calibre-ebook.com/whats-new"
       - "Releases | https://github.com/kovidgoyal/calibre/releases"

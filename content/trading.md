@@ -42,14 +42,10 @@ blocks:
   - title: "Cryptocurrency"
     row:
       - "CryptoCraft | https://www.cryptocraft.com/"
-  - row:
-      - "Coins.PH | https://app.coins.ph/wallet"
-  - row:
+      - "CoinMarketCap | https://coinmarketcap.com/"
       - "BTCPHP | https://www.coingecko.com/en/coins/bitcoin/php"
   - row:
-      - "CoinMarketCap | https://coinmarketcap.com/"
-  - row:
+      - "Coins.PH | https://app.coins.ph/wallet"
       - "Uphold | https://uphold.com/dashboard"
-  - row:
       - "Kucoin | https://www.kucoin.com/account"
 ---

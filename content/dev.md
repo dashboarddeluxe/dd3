@@ -21,16 +21,21 @@ blocks:
       - "Header Security Scan | https://securityheaders.com/?q=https%3A%2F%2Fdashd.netlify.app%2F"
   - row:
       - "FB Sharing Debugger | https://developers.facebook.com/tools/debug/"
-  - row:
       - "Dr Link Checker | https://www.drlinkcheck.com/"
       - "Dead Link Checker | https://www.deadlinkchecker.com/"
   - row:
       - "Can I Use | https://caniuse.com/"
       - "MDN | https://developer.mozilla.org/"
-  - row:
-      - "Namesilo | https://www.namesilo.com"
+  - title: "Tools"
+    row:
+      - "Squoosh | https://squoosh.app/"
+      - "Bundlephobia | https://bundlephobia.com/"
+      - "Excalidraw | https://excalidraw.com/"
   - title: "PHP"
     row:
+      - "PHP.net | https://www.php.net/"
+      - "3v4l | https://3v4l.org/"
+  - row:
       - "Clean Code PHP | https://github.com/jupeter/clean-code-php"
   - row:
       - "Laravel | https://laravel.com"
@@ -70,6 +75,7 @@ blocks:
       - "Releases | https://github.com/leokhoa/laragon/releases"
   - title: "Text Editors"
     row:
+      - "Cursor | https://cursor.com/"
       - "VS Codium | https://vscodium.com/"
       - "Releases | https://github.com/VSCodium/vscodium/releases"
   - row:
@@ -91,6 +97,8 @@ blocks:
     row:
       - "Netlify | https://app.netlify.com"
       - "Dashboard Deluxe | https://dashd.netlify.app"
+      - "Cloudflare Pages | https://dash.cloudflare.com/"
+      - "Namesilo | https://www.namesilo.com"
   - row:
       - "Github | https://github.com"
       - "Dashboard Deluxe | https://github.com/dashboarddeluxe/"
@@ -112,12 +120,9 @@ blocks:
       - "Releases | https://github.com/tailwindlabs/tailwindcss/releases"
   - row:
       - "Awesome TailwindCSS | https://awesomeopensource.com/project/aniftyco/awesome-tailwindcss"
-  - row:
       - "TailBlocks | https://tailblocks.cc/"
-  - row:
       - "Wicked Blocks | https://wickedblocks.dev/"
   - row:
       - "Made with Tailwind | https://madewithtailwindcss.com/"
-  - row:
       - "Tailwind CSS Cheatsheet | https://twcss.pages.dev/"
 ---
