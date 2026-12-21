@@ -19,6 +19,10 @@ blocks:
   - label: NBA Traditional Stats
     from: nba_traditional:leaders
   - row:
+      - "Hoops Junkie | https://hoopsjunkie.io/"
+      - "JUNKIE Wins | https://hoopsjunkie.io/stats/players/rapm/junkie-wins"
+      - "NET Rating Diff | https://hoopsjunkie.io/stats/players/on-off/net-rating-diff"
+  - row:
       - "Basketball Reference | https://www.basketball-reference.com/"
       - "Spurs | https://www.basketball-reference.com/teams/SAS/"
       - "NBA Top Plays | https://www.youtube.com/@NBA/search?query=NBA%20Top%20Plays"
